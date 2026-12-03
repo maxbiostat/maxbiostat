@@ -29,7 +29,8 @@ If you are a student and would like to work with me, I suggest you browse my [St
 - The [paper](https://link.springer.com/article/10.1007/s11749-026-01033-8) on classical and Bayesian approaches to inference and diagnostics in a class of bivariate Beta distributions is now out in _Test_. Joint work with [Lucas Moschen](https://lucasmoschen.github.io/). [[ArXiv](https://arxiv.org/abs/2303.01271)].
 - The manuscript describing SubTreeLeap, an adaptive tree proposal mechanism for Markov chain Monte Carlo on the space of time-calibrated phylogenies has been posted to [ArXiv](https://arxiv.org/abs/2609.02445). Amazing work by Marius Brusselmans, Guy Baele and others!
 - Our [preprint](https://arxiv.org/abs/2609.13976) on Bayesian dynamic borrowing is now out. Congratulations to [Ezequiel Braga](https://github.com/EzequielEBS) for leading this massive effort along [Xinxin Chen](https://www.linkedin.com/in/xinxin-chen-b269981a6/)!
-- Dr. Angie Shen's [paper](https://www.tandfonline.com/doi/abs/10.1080/10543406.2026.2744717) on the connection between the normalised power prior and hierarchical models is now out at the _Journal of Biopharmaceutical Statistics_. [[ArXiv](https://arxiv.org/abs/2404.02453)]. 
+- Dr. Angie Shen's [paper](https://www.tandfonline.com/doi/abs/10.1080/10543406.2026.2744717) on the connection between the normalised power prior and hierarchical models is now out at the _Journal of Biopharmaceutical Statistics_. [[ArXiv](https://arxiv.org/abs/2404.02453)].
+- [Isaque](https://github.com/isaquepim)'s review [paper](https://doi.org/10.1214/26-SS159) on spatial confounding is now out at _Statistics Surveys_. Joint work With Marcos O. Prates. [[ArXiV]](https://arxiv.org/abs/2602.17792).
   
 
 
@@ -45,7 +46,7 @@ If you are a student and would like to work with me, I suggest you browse my [St
 - Our [paper](https://doi.org/10.1098/rsos.241261) on the Episcanner framework is now out at the _Royal Society Open Science_. Congratulations are in order for Eduardo and Flávio, who led this amazing work!
 - Our paper with Jiansi Gao, Erick Matsen and many of the usual suspects  has been accepted at _PNAS_, which moves towards understanding what makes phylodynamic inference so challenging. Special congratulations are in order to Jay for leading this massive undertaking! [[PNAS]](https://doi.org/10.1073/pnas.2510938123) [[BioarXiv]](https://doi.org/10.1101/2025.06.10.657742).
 - Our [Mosqlimate](https://mosqlimate.org/) paper on forecast ensembles for dengue is now out at [PNAS](https://www.pnas.org/doi/10.1073/pnas.2508989123). This was a real _tour de force_ and I think special congratulations are in order for [Eduardo Araújo](https://github.com/eduardocorrearaujo), who lead the effort!  [[MedArXiV](https://www.medrxiv.org/content/10.1101/2025.05.12.25327419v1)]. Funded by [@wellcometrust](https://wellcome.org/).
-- [Isaque](https://github.com/isaquepim)'s review paper on spatial confounding has now been posted to [ArXiV](https://arxiv.org/abs/2602.17792). Joint work With Marcos O. Prates.
+- 
 - Our [paper](https://arxiv.org/abs/2506.20060) with Ethan Alt (GSK), Xinxin Chen and Joe Ibrahim (UNC)  on the wonderful [**hdbayes**](https://cran.r-project.org/web/packages/hdbayes/index.html) package has now been accepted at the [R journal](https://journal.r-project.org/). Check out the package on [Github](https://github.com/ethan-alt/hdbayes) also!
 
   
