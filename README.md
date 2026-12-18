@@ -30,7 +30,7 @@ If you are a student and would like to work with me, I suggest you browse my [St
 - Our [preprint](https://arxiv.org/abs/2609.13976) on Bayesian dynamic borrowing is now out. Congratulations to [Ezequiel Braga](https://github.com/EzequielEBS) for leading this massive effort along [Xinxin Chen](https://www.linkedin.com/in/xinxin-chen-b269981a6/)!
 - Dr. Angie Shen's [paper](https://www.tandfonline.com/doi/abs/10.1080/10543406.2026.2744717) on the connection between the normalised power prior and hierarchical models is now out at the _Journal of Biopharmaceutical Statistics_. [[ArXiv](https://arxiv.org/abs/2404.02453)].
 - [Isaque](https://github.com/isaquepim)'s review [paper](https://doi.org/10.1214/26-SS159) on spatial confounding is now out at _Statistics Surveys_. Joint work With Marcos O. Prates. [[ArXiV]](https://arxiv.org/abs/2602.17792).
-- [Yure](https://github.com/yure-sdo)'s paper on variational inference for the normalised power prior is now  on [[ArXiv](https://arxiv.org/abs/2612.27417)]. Joint work with the usual suspects.
+- [Yure](https://github.com/yure-sdo)'s paper on variational inference for the normalised power prior is now  on [ArXiv](https://arxiv.org/abs/2612.27417). Joint work with the usual suspects.
   
 
 
